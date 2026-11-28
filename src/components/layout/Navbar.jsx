@@ -14,7 +14,7 @@ const Navbar = () => {
   const { openMobileMenu, setOpenMobileMenu } = useMainContext();
 
   return (
-    <header className="px-10 py-8 flex justify-between items-center">
+    <header className="flex justify-between items-center">
       <div
         onClick={() => {
           setOpenMobileMenu(!openMobileMenu);
